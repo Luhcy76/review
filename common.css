@@ -1,0 +1,6 @@
+#gate{position:fixed;inset:0;display:grid;place-items:center;z-index:99999;background:#f6f7f3;font:16px/1.65 -apple-system,"Microsoft YaHei",sans-serif;color:#183f3a}
+#gate section{box-sizing:border-box;border:1px solid #dce6df;border-radius:24px;padding:30px;max-width:min(86vw,410px);background:white}
+#gate strong{font-size:22px}#gate p{color:#4e6460;margin-bottom:10px}#gate a{color:#186050;font-weight:bold}.dotbook{font-size:32px;color:#218472}#gate~*{visibility:hidden}
+#side a.homeLink{display:block;margin:2px 12px 12px;padding:9px 12px;color:inherit;background:#8881;border-radius:9px;font-size:14px;text-decoration:none}
+.pic .paperWait{display:block;min-height:180px;min-width:60vw;background:linear-gradient(120deg,#eef3f2,#fafaf7)}
+.retryLoad{display:block;background:#145c53;color:white;min-height:44px;padding:10px 24px;border-radius:10px}
