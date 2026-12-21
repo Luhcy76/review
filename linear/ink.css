@@ -70,3 +70,30 @@ button,select,summary{touch-action:manipulation}
 
 
 
+
+
+/* Exam practice uses the same ink books as chapter exercises. */
+body.exam-practice .frame>#side{display:none}
+body.exam-practice .frame>main{width:100%;max-width:none;min-width:0;padding-inline:clamp(10px,2vw,28px)}
+.exam-workspace{width:100%;max-width:1440px;margin:0 auto}
+.exam-workhead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:4px 0 13px}
+.exam-workhead h1{font-size:clamp(1.15rem,2.5vw,1.6rem);margin:0}
+.exam-spread{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
+.exam-spread>.card{min-width:0;margin:0;padding:clamp(10px,1.5vw,20px)}
+.exam-readbar{display:flex;gap:8px;justify-content:space-between;align-items:center;flex-wrap:wrap;min-height:42px;margin-bottom:7px;color:var(--teal)}
+.exam-readbar label{display:flex;align-items:center;gap:6px;font-size:.84rem;max-width:100%}
+.exam-readbar select{padding:5px 6px;font-size:16px}
+.exam-view{max-height:65dvh;overflow:auto;border:1px solid var(--line);border-radius:8px;background:white;overscroll-behavior:contain}
+.exam-source{width:100%;min-height:70px}
+.exam-source img{width:100%;display:block;height:auto;pointer-events:none;-webkit-user-drag:none}
+.exam-spread .buttons,.exam-spread .examJump{display:flex;gap:5px;align-items:center;flex-wrap:wrap;margin:0 0 7px}
+.exam-spread .examJump{justify-content:flex-start}
+.exam-spread .buttons button,.exam-spread .examJump button{min-height:34px;padding:4px 9px}
+.exam-spread .buttons span{font-size:.86rem}
+.exam-spread button:disabled{opacity:.42;cursor:default}
+.exam-spread .exam-local{font-size:.83rem;color:#435b5d;margin:0 0 8px}
+.exam-notes .scratch{aspect-ratio:1}
+@media(max-width:660px){
+ .exam-spread{grid-template-columns:minmax(0,1fr);gap:10px}
+ .exam-view{max-height:40dvh}
+}
