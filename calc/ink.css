@@ -97,3 +97,15 @@ body.exam-practice .frame>main{width:100%;max-width:none;min-width:0;padding-inl
  .exam-spread{grid-template-columns:minmax(0,1fr);gap:10px}
  .exam-view{max-height:40dvh}
 }
+
+
+.pick-feature{background:#edf8f5;border-color:#a8d9ce;margin-bottom:16px}.pick-feature h2{margin-top:0}
+.pick-guide{max-width:1160px;margin:auto}.pick-guide .hub{max-width:none}.pick-guide>.pill{margin-bottom:7px}
+.pick-card{container-type:inline-size;margin-block:14px;scroll-margin-top:calc(var(--top) + 78px)}
+.pick-card .row{flex-wrap:wrap;gap:7px}
+.pick-body{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:10px}
+.pick-prompts img{display:block;width:100%;height:auto;min-height:45px;background:white;border-radius:6px}.pick-prompts img+img{margin-top:10px}
+.pick-stem .src{gap:8px;display:flex;flex-wrap:wrap}.pick-stem .src button{min-height:35px}
+.pick-prose{white-space:pre-line;overflow-wrap:anywhere}.pick-jump{margin:8px 0 16px}.pick-jump summary{cursor:pointer;font-weight:650;color:var(--teal)}
+.pick-body>[data-book]{min-width:0}.pick-misses{margin-block:15px}
+@container (min-width:660px){.pick-body:has(.scratch){grid-template-columns:minmax(0,1.10fr) minmax(0,1fr);gap:14px;align-items:start}}
