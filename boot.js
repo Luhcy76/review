@@ -31,9 +31,16 @@
      const count=['11','14','25','27','31','35','41','42','53','57'].includes(x.slice(-2))?15:10;
      return Array.from({length:count},(_,i)=>!!(String(d[x].values?.[i]||'').trim()||d[x].inks?.[i]?.length)).every(Boolean)
     }).length:d.done?.length||0;
-    el.querySelector('small').textContent=eng?'5 个单元　·　20 篇原声':v.chapters+' 章　·　'+v.topics+' 个知识点　·　'+v.qs+' 题';
-    el.querySelector('.count').textContent=(eng?'已完成 ':'已掌握 ')+n+' / '+v.qs;
-    el.querySelector('progress').max=v.qs;el.querySelector('progress').value=n;
+
+    let total=v.qs
+    if(k==='cpp'&&v.held){
+     const hidden=v.held.filter(id=>!d.unlocked?.includes(id.split('-')[0]))
+     total-=hidden.length
+     n=(d.done||[]).filter(id=>!hidden.includes(id)).length
+    }
+    el.querySelector('small').textContent=eng?'5 个单元　·　20 篇原声':v.chapters+' 章　·　'+v.topics+' 个知识点　·　'+total+' 题';
+    el.querySelector('.count').textContent=(eng?'已完成 ':'已掌握 ')+n+' / '+total;
+    el.querySelector('progress').max=total;el.querySelector('progress').value=n;
     el.querySelector('em').textContent=(eng?d.last:d.last||n)?'继续复习':'开始复习';
    }
   }

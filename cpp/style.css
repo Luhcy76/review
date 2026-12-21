@@ -30,3 +30,23 @@ pre{background:#eff6f5;border:1px solid #dfedeb;color:#143949;padding:17px 18px;
 @media(max-width:420px){.top nav .ico{display:none}.top nav{margin:0 7px}.head .tag{display:none}.intro .meta{font-size:13px}.head{gap:7px}.head h2{min-width:115px}}
 
 @media(min-width:741px) and (max-width:960px){.meta i:last-of-type{display:inline}.meta{font-size:13px;gap:5px}.intro{padding:20px 10px 20px 20px}} .meta{letter-spacing:0}.card .task{font-size:1rem}.refset button,.actions button,.noteBtn{min-height:44px} .buttons select,.turn select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#147366 50%),linear-gradient(135deg,#147366 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:32px}
+/* Chapters 7–14 */
+.guide,.under,.drillhead{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.guide{padding:15px 18px;margin-bottom:16px;border-radius:13px;border:1px solid #d4e6e0;background:#fff;color:var(--ink)}
+.guide div{margin-right:auto}.guide strong,.guide small{display:block}
+.sheet{margin-bottom:18px}.sheet .head{margin-bottom:5px}
+.pageRange{font-size:.82rem;color:var(--muted);margin-bottom:15px}
+.deeper h3{margin:21px 0 6px;font-size:1.04rem;color:var(--ink);display:block}
+.deeper h3:before{content:"";display:inline-block;background:#159483;width:4px;height:1em;vertical-align:-2px;margin-right:9px;border-radius:4px}
+.deeper{color:#324b4c;overflow-wrap:anywhere}.under{justify-content:flex-end;margin:14px 0 0}
+.tocList>small{display:block;padding:10px 8px 6px;font-weight:600;color:var(--teal)}
+.tocList button span,.row strong,.drillhead button{flex-shrink:0}
+.startPractice{padding:22px 25px;background:#164d48;color:#fff;border-radius:16px;margin:28px 0 18px}
+.startPractice .eyebrow,.startPractice p{color:#d3ebe7;font-size:.9rem}
+.startPractice h2{margin:6px 0 10px}.startPractice .buttons{margin-bottom:0}
+.startPractice button{color:#154642}.drillhead{padding-top:12px;border-top:1px solid #cbdad7}
+.drillhead button{font-size:.87rem;color:var(--teal)}
+.groupName{font-weight:600;font-size:1rem;margin:17px 0 10px;color:var(--teal)}
+.sheet,.drillhead,.card{scroll-margin-top:16px}
+.src,.row,.choices button,.paper,.sol{overflow-wrap:anywhere}.src a{display:inline-block}
+@media(max-width:740px){.guide{gap:9px;padding:13px}.guide div{width:100%}.guide .primary,.guide .pill{padding:9px 11px;font-size:.84rem}.startPractice{padding:17px}.sheet .head h2{font-size:1.16rem}.drillhead h2{font-size:1.14rem}.practice.drillhead{display:flex}.row{flex-wrap:wrap}.tocList button{padding:11px 6px}}
